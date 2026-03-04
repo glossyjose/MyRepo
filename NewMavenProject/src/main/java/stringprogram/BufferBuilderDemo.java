@@ -21,7 +21,7 @@ public class BufferBuilderDemo {
 		//replace() - to replace the character or word in the string
 		System.out.println(var2.replace(5, 7, "basically"));
 		
-		//delete() to delete the starting or ending inde position
+		//delete() to delete the starting or ending index position
 		System.out.println(var2.delete(5, 13));
 		
 		//reverse()  to reverse a string

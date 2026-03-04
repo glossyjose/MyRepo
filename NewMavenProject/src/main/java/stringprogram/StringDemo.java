@@ -5,15 +5,16 @@ public class StringDemo {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		String s1="Hello";
-		String s2="Hello";
+		String s2="Hello";  //String object using String literals
 		
-		String s3=new String("Glossy");
+		String s3=new String("Glossy"); //String object using new keyword
 		
 		System.out.println(s1);
 		System.out.println(s3);
 		
 		//charAt()  To return the character of the string based on the index position
 		System.out.println(s3.charAt(0));
+		
 		
 		//length()  To return the length of the string
 		System.out.println(s3.length());
@@ -40,7 +41,7 @@ public class StringDemo {
 		System.out.println(s3.toUpperCase());
 		System.out.println(s1.toUpperCase());
 		
-		//toLowerCae() to convert small case letters to upper case 
+		//toLowerCae() to convert Upper case letters to lower case 
 		System.out.println(s3);
 		System.out.println(s3.toLowerCase());
 		System.out.println(s1.toUpperCase().toLowerCase());
@@ -68,6 +69,7 @@ public class StringDemo {
 		//== equals operator
 		System.out.println(s6==s7); //literal string is pointing to same location, hence it is true
 		System.out.println(s6==s5);  
+		 
 		System.out.println(s8==s9);  //new keyword object is pointing to 2 different location, hence it is false
 		//equal operator is used to compare the object references. if 2 variables pointing to the same memory location. On the other hand equals method is used to check the value
 	    
@@ -81,6 +83,16 @@ public class StringDemo {
 		System.out.println(var3.substring(10));
 		System.out.println(s5.substring(0));
 		System.out.println(var3.substring(6, 15));
+		System.out.println(s7==s8);
+		
+		System.out.println("testing: " +var3);
+		
+		String var4 = "Amma";
+		String var5 = "Amma";
+		String var6 = new String("Appa");
+		String var7 =new String("Appa");
+		System.out.println(var4==var5);
+		System.out.println(var6==var7);
 	 }
 	
 
